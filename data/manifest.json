@@ -150,6 +150,17 @@
           "retrieved_at": "2026-12-11T04:30:43+00:00",
           "sha256": "1b0d53994bd24d81531805059756ee6d66bfef0531c764edb3a478ac6bb19106",
           "vintage": 2024
+        },
+        {
+          "api_modified": "2025-09-02 17:33:43.0",
+          "api_title": "ACS 5-Year Comparison Profiles",
+          "bytes": 19636,
+          "etag": null,
+          "last_modified": null,
+          "path": "data/raw/acs-meta/2026-12-17/acs5_2024_meta.json",
+          "retrieved_at": "2026-12-17T17:16:11+00:00",
+          "sha256": "861822df2be4a375fe8ed954d618ac6899a1fda70301100d1cc25047e67274cd",
+          "vintage": 2024
         }
       ]
     },
