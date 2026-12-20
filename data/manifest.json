@@ -172,6 +172,17 @@
           "retrieved_at": "2026-12-19T11:26:16+00:00",
           "sha256": "0bee1a47e246ecd902f78472f5ccf6204c608a7de8e60d5806e35a45431980ab",
           "vintage": 2024
+        },
+        {
+          "api_modified": "2025-09-02 17:33:50.0",
+          "api_title": "ACS 5-Year Detailed Tables",
+          "bytes": 19636,
+          "etag": null,
+          "last_modified": null,
+          "path": "data/raw/acs-meta/2026-12-20/acs5_2024_meta.json",
+          "retrieved_at": "2026-12-20T11:26:09+00:00",
+          "sha256": "1b0d53994bd24d81531805059756ee6d66bfef0531c764edb3a478ac6bb19106",
+          "vintage": 2024
         }
       ]
     },
